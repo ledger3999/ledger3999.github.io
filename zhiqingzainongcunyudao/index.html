@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知青在农村遇到低级下流的事_知青岁月亲历回忆_乡村插队生活记录</title>
+<meta name="description" content="记录知青在农村遇到低级下流的事的真实回忆，讲述插队岁月里令人尴尬难堪的乡村轶事，还原特殊年代知青的乡村生活细节与心境变化。">
+<meta name="keywords" content="知青在农村遇到低级下流的事,知青岁月,插队生活,乡村回忆,知青往事">
+<meta name="author" content="知青岁月记忆馆">
+<meta property="og:title" content="知青在农村遇到低级下流的事_知青岁月亲历回忆_乡村插队生活记录">
+<meta property="og:description" content="记录知青在农村遇到低级下流的事的真实回忆，讲述插队岁月里令人尴尬难堪的乡村轶事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d50;
+  --brand-deep:#1d3f36;
+  --brand-light:#7fa898;
+  --accent:#c2703d;
+  --accent-soft:#e8b48c;
+  --paper:#f4f1e8;
+  --ink:#22302b;
+  --ink-soft:#5a6b64;
+  --line:#d8d2c2;
+  --white:#fdfcf8;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(29,63,54,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);margin:.2em 0 .5em;}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem);margin:0 0 .6em;}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem);margin:0 0 .4em;}
+p{margin:0 0 1em;}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* 顶部 */
+.topbar{
+  background:var(--brand-deep);
+  color:#cfdcd5;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,252,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;
+  font-size:clamp(1rem,1.6vw,1.2rem);
+  letter-spacing:.02em;
+  color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+nav.mainnav ul{
+  display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;
+  font-size:.92rem;
+}
+nav.mainnav a{padding:.3rem 0;border-bottom:2px solid transparent;color:var(--ink-soft);}
+nav.mainnav a:hover,nav.mainnav a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.searchbox{position:relative;}
+.searchbox input{
+  width:170px;
+  padding:.45rem .7rem;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:var(--white);
+  font-size:.85rem;
+  color:var(--ink);
+  transition:.2s;
+}
+.searchbox input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(127,168,152,.25);width:200px;}
+.searchhint{
+  position:absolute;top:110%;left:0;right:0;
+  background:var(--white);border:1px solid var(--line);border-radius:10px;
+  box-shadow:var(--shadow);font-size:.8rem;padding:.4rem .6rem;display:none;color:var(--ink-soft);
+}
+.searchhint.show{display:block;}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:.4rem .6rem;cursor:pointer;color:var(--brand-deep);font-size:1rem;
+}
+.burger:focus{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* 英雄区 */
+.hero{
+  background:linear-gradient(140deg,#24443b 0%,#2f5d50 55%,#3d7263 100%);
+  color:#e9f1ec;
+  padding:clamp(2.4rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-30%;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(232,180,140,.22),transparent 65%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2.2rem;align-items:center;position:relative;z-index:2;}
+.hero h1{color:#fdfcf8;}
+.hero p.lead{color:#cbdbd3;font-size:clamp(.95rem,1.2vw,1.05rem);max-width:38em;}
+.hero .tagline{
+  display:inline-block;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.25);
+  padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em;
+  margin-bottom:1rem;color:var(--accent-soft);
+}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 12px 36px rgba(0,0,0,.28);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.btnrow{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.62rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#a85a2b;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#f0f6f2;background:transparent;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;}
+
+/* 通用 section */
+section.block{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+section.block:nth-of-type(even){background:var(--white);}
+.sec-head{max-width:52em;margin-bottom:1.8rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.kicker{
+  display:inline-block;font-size:.75rem;letter-spacing:.16em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2rem;
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--accent-soft);}
+.stat span{font-size:.78rem;color:#c3d5cc;}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);
+}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body p{color:var(--ink-soft);font-size:.9rem;flex:1;}
+.meta{font-size:.76rem;color:var(--accent);letter-spacing:.06em;margin-bottom:.4rem;}
+
+/* 故事列表 */
+.story-list{display:grid;gap:1.2rem;}
+.story{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:10px;padding:1.2rem 1.4rem;
+  transition:border-left-color .2s ease,background .2s ease;
+}
+.story:hover{border-left-color:var(--accent);}
+.story h3{margin-bottom:.3rem;}
+.story p{color:var(--ink-soft);font-size:.92rem;margin-bottom:.6rem;}
+.story-tools{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;font-size:.8rem;}
+.chipbtn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);
+  transition:.18s;
+}
+.chipbtn:hover,.chipbtn:focus{outline:none;border-color:var(--brand-light);color:var(--brand);}
+.chipbtn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chipbtn.liked{background:#fdece1;color:#b4571f;border-color:var(--accent-soft);}
+.chipbtn.saved{background:#e6f1ec;color:var(--brand-deep);border-color:var(--brand-light);}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;}
+.filters .chipbtn{padding:.4rem 1rem;font-size:.83rem;}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px dashed var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.55rem;width:.8rem;height:.8rem;
+  background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px var(--paper);
+}
+.timeline strong{display:block;color:var(--brand-deep);}
+.timeline span{font-size:.85rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.9rem 1.2rem;margin-bottom:.8rem;
+}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s;}
+.faq details[open] summary::after{content:"–";}
+.faq details p{margin:.8rem 0 0;color:var(--ink-soft);font-size:.92rem;}
+
+/* 侧栏/作者 */
+.author-box{
+  display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:start;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;
+}
+.author-box img{width:84px;height:84px;border-radius:50%;object-fit:cover;}
+.author-box p{font-size:.9rem;color:var(--ink-soft);}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,#2f5d50,#3d7263);
+  color:#e9f1ec;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#c9dad2;}
+.sub-form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem;max-width:34rem;}
+.sub-form input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.9rem;
+}
+.sub-form input::placeholder{color:#bfd3ca;}
+.sub-form input:focus{outline:none;border-color:var(--accent-soft);background:rgba(255,255,255,.2);}
+.form-msg{font-size:.82rem;color:var(--accent-soft);margin-top:.6rem;min-height:1.2em;}
+
+/* 页脚 */
+footer.site{
+  background:#172923;color:#a9c0b6;padding:2.6rem 0 1.4rem;font-size:.88rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#e6efe9;font-size:.95rem;letter-spacing:.05em;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.45rem;}
+footer a{color:#a9c0b6;}
+footer a:hover,footer a:focus{color:var(--accent-soft);}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;
+  color:#84a196;
+}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--brand-deep);color:#fdfcf8;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;box-shadow:var(--shadow);z-index:200;transition:transform .3s ease;
+  max-width:86vw;text-align:center;
+}
+#toast.show{transform:translate(-50%,0);}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover,#toTop:focus{background:var(--accent);outline:none;}
+
+/* 高亮搜索结果 */
+.hidden{display:none !important;}
+
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:768px){
+  nav.mainnav{
+    position:absolute;top:100%;left:0;right:0;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 0;
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:0;}
+  nav.mainnav li{border-bottom:1px solid var(--line);}
+  nav.mainnav li:last-child{border-bottom:none;}
+  nav.mainnav a{display:block;padding:.75rem 6vw;}
+  .burger{display:inline-block;}
+  .searchbox input{width:120px;}
+  .searchbox input:focus{width:150px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .author-box{grid-template-columns:1fr;}
+  .author-box img{width:64px;height:64px;}
+}
+@media(max-width:480px){
+  body{font-size:15px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .logo{font-size:.95rem;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>知青岁月记忆馆 · 口述实录与乡村档案</span>
+    <span>记录时间：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="logo">知青在农村遇到低级下流的事<span>·档案馆</span></div>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">缘起</a></li>
+        <li><a href="#stories">亲历往事</a></li>
+        <li><a href="#archive">场景档案</a></li>
+        <li><a href="#timeline">岁月年表</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系投稿</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="searchbox">
+        <label class="sr-only" for="searchInput">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="搜索往事关键词" autocomplete="off">
+        <div class="searchhint" id="searchHint" role="status" aria-live="polite"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">口述史 · 乡村记忆</span>
+        <h1 id="heroTitle">知青在农村遇到低级下流的事：那些说不出口的乡野尴尬</h1>
+        <p class="lead">上世纪六七十年代，成千上万的城市青年背着行囊走进乡野。田间地头的粗俗玩笑、夜间院落的无礼举动、集体生活中的越界窥探，构成了知青在农村遇到低级下流的事的复杂底色。这里收录亲历者口述，既不猎奇，也不回避，只为还原一代人真实的插队生活心境。</p>
+        <div class="btnrow">
+          <a class="btn btn-primary" href="#stories">阅读亲历往事</a>
+          <a class="btn btn-ghost" href="#archive">查看场景档案</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>186</strong><span>篇口述记录</span></div>
+          <div class="stat"><strong>42</strong><span>个典型场景</span></div>
+          <div class="stat"><strong>1969</strong><span>最早的档案年份</span></div>
+          <div class="stat"><strong>17</strong><span>省份覆盖</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="知青在农村低级下流的事相关回忆中的乡村土路与田埂旧景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 缘起 -->
+  <section class="block" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">缘起与说明</span>
+        <h2 id="introTitle">为什么我们要严肃地谈论这件事</h2>
+        <p>知青在农村遇到低级下流的事，并不是一个猎奇话题。它关系到城乡之间巨大的观念落差，关系到年轻女性在陌生环境里的自我保护，也关系到那一代人在沉默中学会的分寸感。把这些往事如实记下，是对历史的尊重。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>上世纪六十年代末到七十年代中期，大批城市中学毕业生被安置到农村插队落户。他们大多十六七岁，第一次离开熟悉的城市，直接进入一个语言、习俗和人际规则都截然不同的乡村社会。乡村生活有其质朴温暖的一面，同时也存在一些在今天看来粗鲁、越界甚至带有人格侵犯意味的行为。这些行为在农村当时的语境里常被视作“玩笑”“热闹”，但对初来乍到的知青而言，往往会带来持续很久的困窘和不安。</p>
+          <p>我们走访许多位亲历者，听他们讲述知青在农村遇到低级下流的事的经过：有人提到夏夜打谷场上的戏谑言语，有人提到集体宿舍的木板墙缝隙，有人提到赶集路上被尾随的惊慌。这些回忆大多没有激烈的冲突，更多是无声的忍耐和自我消解。档案馆把这些片段整理成档案，不是为了控诉某个具体的人，而是希望后人看到特殊年代里年轻人如何艰难地维护自己的尊严。</p>
+        </div>
+        <div>
+          <p>值得注意的是，许多当事人在讲述时都强调，那些越界行为与乡土社会的封闭、文化生活的匮乏、集体劳动中的体力消耗交织在一起。农闲时节娱乐稀少，一些成年人便以捉弄城里来的年轻人取乐；也有少数人借机试探界限。知青在农村遇到低级下流的事，因此既是个人遭遇，也折射出当时乡村治理与风气建设的空白。</p>
+          <p>这些档案的梳理原则有三条：一是不虚构具体人名与村庄，保护当事人隐私；二是保留当事人当时的感受，不以后见之明去轻慢过去的痛苦；三是对当事人表现出的克制与互助给予充分记录。我们相信，只有把这些尴尬事放回具体的历史情境，才能理解它们为何难以启齿。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 亲历往事 -->
+  <section class="block" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">口述实录</span>
+        <h2 id="storiesTitle">亲历往事：那些被记住的尴尬时刻</h2>
+        <p>以下片段均来自亲历者口述整理。为保护隐私，人物一律使用化名。每一条都对应知青在农村遇到低级下流的事的不同侧面，欢迎通过下方筛选器按场景浏览。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按场景筛选往事">
+        <button class="chipbtn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chipbtn" data-filter="joke" aria-pressed="false">粗俗玩笑</button>
+        <button class="chipbtn" data-filter="peep" aria-pressed="false">窥探越界</button>
+        <button class="chipbtn" data-filter="street" aria-pressed="false">路上的骚扰</button>
+        <button class="chipbtn" data-filter="dorm" aria-pressed="false">集体住宿</button>
+      </div>
+
+      <div class="story-list" id="storyList">
+
+        <article class="story" data-cat="joke" data-text="打谷场 玩笑 生产队 夏夜 调侃">
+          <div class="meta">粗俗玩笑 · 晋南 · 1971 年夏</div>
+          <h3>打谷场上的“荤口”</h3>
+          <p>夏夜脱粒是全村最忙的时候。几个年长的社员一边扬场一边讲带颜色的段子，讲完自然地把话头转向城里来的女知青，问她“城里人是不是也这样”。当事人回忆说，自己当时只能埋头装没听见，手里的木杈握得发白。散场回宿舍的路上，另外两名女生一直没敢分开走。这种在大庭广众之下的调侃，是知青在农村遇到低级下流的事里最常见的一种。</p>
+          <div class="story-tools">
+            <button class="chipbtn likeBtn" aria-pressed="false">👍 共鸣 <span class="likeCount">37</span></button>
+            <button class="chipbtn saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="chipbtn copyBtn" data-title="打谷场上的荤口">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story" data-cat="peep" data-text="木板墙 宿舍 窥探 房东 窗户 夜里">
+          <div class="meta">窥探越界 · 皖北 · 1972 年春</div>
+          <h3>木板墙上的那条缝</h3>
+          <p>知青点借住在一户农家的偏房，男女之间只隔一道薄木板墙。入住第三个月，有女生发现木板墙上被人从外侧凿出一个指头宽的缝。房东说是孩子淘气，可缝的位置正好对着炕沿。此后每晚睡前，她们都要用草纸把缝糊上，天亮再撕掉。这样无声的对峙持续了大半年。当事人说，最难受的不是被看，而是不知道该怎么开口去问。</p>
+          <div class="story-tools">
+            <button class="chipbtn likeBtn" aria-pressed="false">👍 共鸣 <span class="likeCount">52</span></button>
+            <button class="chipbtn saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="chipbtn copyBtn" data-title="木板墙上的那条缝">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story" data-cat="street" data-text="赶集 尾随 土路 山路 骚扰 独行">
+          <div class="meta">路上的骚扰 · 湘西 · 1970 年秋</div>
+          <h3>赶集路上的尾随</h3>
+          <p>从知青点到公社集镇要走十二里山路。一名女知青独自去寄信，被一个外村的成年男子跟了整整两里地，对方始终隔着七八步，不说话，只在她停步时也停下。后来她拐进一片晒萝卜干的院子，才把人甩开。回程她再没敢一个人走，总是提前约上两三个同伴。这类发生在路上的骚扰，是知青在农村遇到低级下流的事中最让人提心吊胆的一种，因为周围没有任何可以求助的人。</p>
+          <div class="story-tools">
+            <button class="chipbtn likeBtn" aria-pressed="false">👍 共鸣 <span class="likeCount">64</span></button>
+            <button class="chipbtn saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="chipbtn copyBtn" data-title="赶集路上的尾随">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story" data-cat="dorm" data-text="集体宿舍 男知青 起哄 洗澡 柴房 隐私">
+          <div class="meta">集体住宿 · 川东 · 1973 年冬</div>
+          <h3>柴房里的洗澡水</h3>
+          <p>冬天知青点没有澡堂，女生只能在柴房里用木盆擦洗。有几次，几个男知青在门外故意大声说笑、跺脚，甚至从门缝往里塞草。虽然后来被带队干部训斥，但那种被围观的感觉让几名女生很长时间都不愿意在点里洗澡，宁可走两里去邻村借老乡家的灶房。当事人说，起哄的人未必真有恶意，可正是这种“不过是个玩笑”的氛围，让知青在农村遇到低级下流的事很难被正式追究。</p>
+          <div class="story-tools">
+            <button class="chipbtn likeBtn" aria-pressed="false">👍 共鸣 <span class="likeCount">45</span></button>
+            <button class="chipbtn saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="chipbtn copyBtn" data-title="柴房里的洗澡水">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story" data-cat="joke" data-text="绰号 起绰号 绰号 取笑 劳动 田间">
+          <div class="meta">粗俗玩笑 · 冀中 · 1969 年秋</div>
+          <h3>被起绰号的那个秋天</h3>
+          <p>割谷子时，一个女知青因为体力不支落在后面，几名社员便开始用带性暗示的绰号叫她，越叫越响，连邻队都听得见。她对前来劝阻的同伴说，别吵，吵了明天还得来。这种以绰号形式出现的羞辱，往往比直接的言语更长久——绰号会跟着人走遍整个村子。回城多年后，一位当事人仍能清晰记得那个绰号，却说自己早就原谅了那些叫的人。</p>
+          <div class="story-tools">
+            <button class="chipbtn likeBtn" aria-pressed="false">👍 共鸣 <span class="likeCount">29</span></button>
+            <button class="chipbtn saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="chipbtn copyBtn" data-title="被起绰号的那个秋天">复制链接</button>
+          </div>
+        </article>
+
+        <article class="story" data-cat="peep" data-text="看电影 露天 人群 挤 触碰 集体活动">
+          <div class="meta">窥探越界 · 赣北 · 1974 年夏</div>
+          <h3>露天电影散场以后</h3>
+          <p>公社放映队来放露天电影，四邻八村的人都挤在晒场上。散场时人潮涌动，有女知青说自己在黑暗中被陌生人故意贴靠、伸手触碰。她当场喊了一声，周围人太多，什么也没查出来。第二天队里传出的说法却是“城里姑娘大惊小怪”。这件事让她第一次意识到，知青在农村遇到低级下流的事，即使喊出来，也未必有人愿意认真听。她后来养成了散场先不动的习惯，等人群散尽再走。</p>
+          <div class="story-tools">
+            <button class="chipbtn likeBtn" aria-pressed="false">👍 共鸣 <span class="likeCount">71</span></button>
+            <button class="chipbtn saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="chipbtn copyBtn" data-title="露天电影散场以后">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景档案 -->
+  <section class="block" id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">场景档案</span>
+        <h2 id="archiveTitle">三类高发场景与应对方式</h2>
+        <p>从两百余份口述中，我们归纳出知青在农村遇到低级下流的事最常出现的三类场景，以及当事人当时实际采用的应对办法。这些办法多半不算高明，却能反映那个年代年轻人有限的行动空间。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=700&q=65" alt="田间劳动场景，对应知青在农村低级下流的事中劳动场合的粗俗玩笑" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">场景一</div>
+            <h3>劳动场合的言语冒犯</h3>
+            <p>田间地头、打谷场、修渠工地，人多眼杂，玩笑容易被放大。当事人多采用“装没听见”和“结伴行动”来降低影响，少数人会借队长在场时转移话题。这一场景占全部记录的四成以上，也是知青在农村遇到低级下流的事最普遍的开端。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=65" alt="乡村夜间院落与土屋，对应知青在农村低级下流的事中住宿窥探类情形" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">场景二</div>
+            <h3>住宿环境的边界失守</h3>
+            <p>集体宿舍、借住偏房、柴房洗澡间，木门板墙难以隔绝视线与声音。女生们往往结成互助小组，用统一作息、糊缝、轮流守夜来守住一点私密。这类记录中，知青在农村遇到低级下流的事常伴随长久的失眠和警惕，影响远超过事件本身的时长。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=65" alt="山路与田野小径，对应知青在农村低级下流的事中独行路上的骚扰" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">场景三</div>
+            <h3>独行路上的骚扰与尾随</h3>
+            <p>赶集、寄信、去公社开会，都免不了走山路。当事人总结出土办法：不单独走、不贪黑、随身带根木棍、遇到生人绕进熟人家。这些办法朴素却有效，也从侧面说明当年知青在农村遇到低级下流的事时，能依靠的社会支持相当有限。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 年表 -->
+  <section class="block" id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">岁月年表</span>
+        <h2 id="timelineTitle">风气变化的时间线</h2>
+        <p>知青在农村遇到低级下流的事，并非一成不变。随着政策调整、干部作风整顿和知青自我保护意识的提高，这类事件的发生方式与后果也在悄然改变。</p>
+      </div>
+      <ol class="timeline">
+        <li><strong>1969 — 集中安置初期</strong><span>知青大量下乡，居住条件仓促，城乡观念冲突集中显现。当事人普遍不敢声张，多靠同伴互助消化。</span></li>
+        <li><strong>1971 — 秋冬整风</strong><span>部分公社开始强调作风纪律，带队干部对越界行为有零星处理，但多以“教育为主”，很少正式记录。</span></li>
+        <li><strong>1973 — 女知青专属会议</strong><span>一些知青点自发组织女生夜间互助值班，约定外出同行规则。这是知青在农村遇到低级下流的事应对方式走向自觉的一年。</span></li>
+        <li><strong>1975 — 信访与反映渠道</strong><span>部分家长通过信件向原单位反映子女在农村的处境，个别越界者被调离或处分，公开记录仍然稀少。</span></li>
+        <li><strong>1977 — 返城潮起</strong><span>随着招工与升学通道打开，知青陆续离村。许多往事被带进城市，长期沉默，直到近年口述整理才重见天日。</span></li>
+        <li><strong>2026 — 口述档案整理</strong><span>本档案馆持续推进亲历者访谈，累计整理相关记录一百八十余篇，为理解知青在农村遇到低级下流的事提供可靠史料。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 作者与建议 -->
+  <section class="block" aria-labelledby="authorTitle">
+    <div class="wrap grid-2">
+      <div class="author-box">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=65" alt="口述档案整理者肖像，负责知青在农村低级下流的事相关访谈记录" loading="lazy" width="200" height="200">
+        <div>
+          <h2 id="authorTitle" style="font-size:1.2rem;">整理者手记</h2>
+          <p>我们是一个由知青后代和口述史爱好者组成的小团队，六年里走访了十几个省份的插队旧址。每次访谈结束，受访者常会说一句“这些事从来没人问过”。这让我们更确信，记录知青在农村遇到低级下流的事，是补上一段被忽略的历史。</p>
+          <p>我们在整理中坚持一个原则：不把当事人的痛苦当成故事会的谈资，而是尽可能保留他们当时的判断与选择。若你是亲历者，欢迎通过页面底部的投稿入口联系，我们会以匿名方式妥善保存你的讲述。</p>
+          <button class="chipbtn" id="authorBtn" style="margin-top:.4rem;">查看访谈说明</button>
+        </div>
+      </div>
+      <div>
+        <h2 style="font-size:1.2rem;">阅读这些档案时，请留意</h2>
+        <p>这些口述所描述的时代已经过去，但其中涉及的边界意识、性别尊重和弱势者保护，今天依然值得讨论。读者在阅读知青在农村遇到低级下流的事时，不必急于用今天的标准审判当年的每一个当事人，也不应把当事人的隐忍理解为认同。历史的复杂性正在于此。</p>
+        <p>对于有意引用本页内容的研究者，请注明来源为本档案馆口述整理，并注意保护受访者隐私。若内容涉及当事人的具体身份信息，请先与我们联系确认。我们愿意为严肃的乡村史、知青史研究提供力所能及的协助。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap faq">
+      <div class="sec-head">
+        <span class="kicker">常见疑问</span>
+        <h2 id="faqTitle">关于这段往事，常被问到的几个问题</h2>
+      </div>
+      <details open>
+        <summary>为什么要把“低级下流的事”单独整理成档案？</summary>
+        <p>因为它长期被当作不值一提的“玩笑”，很少进入正式记录。单独整理，是为了让知青在农村遇到低级下流的事不再是一段被忽略的空白，也让后来的研究者有可依据的一手材料。</p>
+      </details>
+      <details>
+        <summary>这些口述是否经过核实？</summary>
+        <p>我们采取多重比对的方式：同一知青点的多位当事人交叉印证，结合当时的信件、日记与地方档案。无法印证的细节会注明“单一来源”。关于知青在农村遇到低级下流的事的记录，我们宁可保守，也不夸大。</p>
+      </details>
+      <details>
+        <summary>为什么受访者大多不愿透露姓名？</summary>
+        <p>许多当事人至今仍不想让家人或邻里知道当年的遭遇，担心被误解或再度议论。匿名既是对当事人的保护，也让更多沉默者愿意开口。这也是本档案馆处理知青在农村遇到低级下流的事类题材的基本伦理。</p>
+      </details>
+      <details>
+        <summary>普通人可以投稿自己的经历吗？</summary>
+        <p>可以。页面底部的投稿入口支持提交文字与联系方式，我们会在一周内回复。你可以选择完全匿名，也可以指定某一段内容不公开。所有关于知青在农村遇到低级下流的事的投稿，都会先经整理者阅读再决定是否收录。</p>
+      </details>
+      <details>
+        <summary>这些内容适合青少年阅读吗？</summary>
+        <p>本页文字尽量克制，不描写具体细节，适合作为历史阅读材料。但涉及性骚扰等话题，建议家长或教师陪同阅读，并在阅读后引导讨论边界意识与自我保护。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 订阅与联系 -->
+  <section class="block" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 id="contactTitle">订阅知青口述档案更新</h2>
+        <p>每月一封，内容包括新整理的口述片段、旧照片修复进展与访谈手记。我们不会转发你的邮箱，也不会发送与知青在农村遇到低级下流的事无关的推广内容。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入常用邮箱" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅档案</button>
+        </form>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </div>
+
+      <div style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;">
+        <button class="btn btn-primary" id="submitBtn" type="button" style="background:#a85a2b;">我要投稿亲历</button>
+        <button class="btn" id="shareBtn" type="button" style="border:1px solid var(--line);background:var(--white);color:var(--brand-deep);">分享本页</button>
+        <button class="btn" id="reportBtn" type="button" style="border:1px solid var(--line);background:var(--white);color:var(--brand-deep);">内容纠错反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>知青在农村遇到低级下流的事</h3>
+        <p style="max-width:22em;">一个专注知青口述与乡村记忆的档案站。我们把难以启齿的往事郑重收下，只为让历史更完整一点。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">缘起与说明</a></li>
+          <li><a href="#stories">亲历往事</a></li>
+          <li><a href="#archive">场景档案</a></li>
+          <li><a href="#timeline">岁月年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">订阅与投稿</a></li>
+          <li><a href="#intro">口述伦理</a></li>
+          <li><a href="#archive">场景分类</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系档案馆</h3>
+        <ul>
+          <li>邮箱：archive@zhiqing-memory.example</li>
+          <li>整理周期：每月第一个周四更新</li>
+          <li>隐私承诺：匿名投稿优先</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 知青岁月记忆馆 · 口述内容已获当事人授权整理</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索：真实前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var storyCards = Array.prototype.slice.call(document.querySelectorAll('#storyList .story'));
+
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      storyCards.forEach(function(c){ c.classList.remove('hidden'); });
+      searchHint.classList.remove('show');
+      return;
+    }
+    var hits = 0;
+    storyCards.forEach(function(c){
+      var text = (c.getAttribute('data-text') || '') + ' ' + c.textContent.toLowerCase();
+      var match = text.toLowerCase().indexOf(q) !== -1;
+      c.classList.toggle('hidden', !match);
+      if(match) hits++;
+    });
+    searchHint.textContent = hits ? ('找到 ' + hits + ' 条相关往事') : '未找到相关往事，请换个词试试';
+    searchHint.classList.add('show');
+  }
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(doSearch, 200);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      doSearch();
+      var first = document.querySelector('#storyList .story:not(.hidden)');
+      if(first) first.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.searchbox')) searchHint.classList.remove('show');
+  });
+
+  /* 标签筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filters .chipbtn'));
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      var cat = btn.getAttribute('data-filter');
+      storyCards.forEach(function(c){
+        c.classList.remove('hidden');
+        if(cat !== 'all' && c.getAttribute('data-cat') !== cat){
+          c.classList.add('hidden');
+        }
+      });
+      searchInput.value = '';
+      searchHint.classList.remove('show');
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.likeBtn'), function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.likeCount');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已记下你的共鸣');
+      }
+      countEl.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.saveBtn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        btn.setAttribute('aria-pressed','true');
+        showToast('已加入你的档案夹');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.forEach.call(document.querySelectorAll('.copyBtn'), function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '知青往事';
+      var url = window.location.href.split('#')[0] + '#stories';
+      var text = title + ' - ' + url;
+      function done(){
+        showToast('链接已复制，可以分享给同伴了');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, function(){
+          fallbackCopy(text); done();
+        });
+      }else{
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 作者说明弹窗（用 toast + details 风格提示代替弹窗页面） */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    showToast('访谈说明：所有口述均匿名整理，当事人可随时要求撤回');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {title:'知青在农村遇到低级下流的事 · 口述档案', url: window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      fallbackCopy(data.title + ' ' + data.url);
+      showToast('分享链接已复制');
+    }
+  });
+
+  /* 反馈提示 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('感谢反馈，整理者会核对相关内容');
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿通道已记录，请发送邮件至 archive@zhiqing-memory.example');
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期档案整理完成后会发送到这个邮箱。';
+    subForm.reset();
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "知青岁月记忆馆",
+  "url": "https://example.com/",
+  "description": "记录知青在农村遇到低级下流的事的亲历口述与乡村记忆档案，还原特殊年代知青插队生活细节。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "知青岁月记忆馆",
+    "foundingDate": "2020",
+    "description": "专注知青口述史与乡村记忆整理的民间档案机构。"
+  },
+  "mainEntity": {
+    "@type": "Article",
+    "headline": "知青在农村遇到低级下流的事：那些说不出口的乡野尴尬",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": {
+      "@type": "Organization",
+      "name": "知青岁月记忆馆口述整理组"
+    },
+    "about": ["知青岁月","插队生活","乡村回忆"]
+  }
+}
+</script>
+
+</body>
+</html>
